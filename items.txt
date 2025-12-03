@@ -1,0 +1,4 @@
+Coin 1
+Candy 5
+Star 10
+Cookie 15
